@@ -1,165 +1,201 @@
-# Building a Personal GitHub Profile Page
 
-## Project Overview
-When you start talking to people in IT or cybersecurity, one question comes up faster than “Have you tried turning it off and back on?”  
+![Professional Cybersecurity Portfolio](assets/portfolio-banner.png)
 
-**“What projects have you done, and where can we see them?”**
+# Professional Cybersecurity Portfolio
 
-As someone new to the IT field, I learned pretty quickly that certifications are great, but employers really want to see **hands-on work**. This project documents how I built a **personal GitHub Pages website** to showcase my projects, labs, and learning journey — without paying for hosting or monthly fees (because I’m new to IT, not new to budgeting).
+**Web development, version control, change management, and static website deployment.**
 
-The result is a live, public portfolio site that proves I can build things, break things, fix things, and document the process without setting anything on fire.
+![Category](https://img.shields.io/badge/Category-Development_and_Deployment-0F172A?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Operational-258452?style=for-the-badge)
+![Hosting](https://img.shields.io/badge/Hosting-GitHub_Pages-0891B2?style=for-the-badge)
 
-<br>
+[View Live Portfolio](https://richardpblair.github.io/)
 
-## Objectives
-- Create a professional, publicly accessible portfolio website
-- Spend exactly **$0** on hosting
-- Learn how GitHub Pages actually works (not just “click buttons and hope”)
-- Gain hands-on experience with:
-  - GitHub repositories
-  - GitHub Pages
-  - HTML and CSS
-  - Git and version control
-- Build something I can confidently show to employers without saying “please ignore that part”
+---
 
-<br>
+## 01 — Project Overview
 
-## Tools & Technologies Used
-- **GitHub** – version control and project hosting
-- **GitHub Pages** – free static site hosting (thank you, internet gods)
-- **HTML & CSS** – structure and styling
-- **VS Code** – where mistakes were made and corrected
-- **Git** – because “undo” only works so many times
-- **Online documentation, tutorials, and AI assistance** – for when I stared at the screen and whispered “why?”
+This project demonstrates the development, deployment,
+and continuous improvement of my professional cybersecurity
+portfolio using GitHub Pages.
 
-<br>
+The original website was developed using a Bootstrap-based
+template and customized to showcase my technical projects,
+professional experience, education, and certifications.
 
-## Project Steps
+A subsequent modernization introduced a consistent visual
+identity, improved navigation, responsive layouts, interactive
+project filtering, and homepage performance optimizations.
 
-### Step 1: Create a GitHub Account
-I created a GitHub account at https://github.com and spent some time getting familiar with repositories, commits, and branches.
+## 02 — Project Objectives
 
-This step was important because GitHub would be doing double duty as:
-- My **code repository**
-- My **public portfolio platform**
+- Establish a professional, publicly accessible portfolio.
+- Develop practical HTML, CSS, and JavaScript skills.
+- Implement version control using Git and GitHub.
+- Deploy a static website using GitHub Pages.
+- Improve website accessibility and performance.
+- Practice controlled development and deployment workflows.
+- Establish a maintainable platform for future technical projects.
 
-Also, GitHub does not care about your feelings — but it *does* reward consistency.
+## 03 — Technologies and Skills
 
-<img src="images/github-account.png" alt="Github Homepage" width="800">
+| Technology | Practical Application |
+|---|---|
+| HTML5 | Website structure and semantic content |
+| CSS3 | Custom styling and responsive layouts |
+| JavaScript | Interactive project filtering and functionality |
+| Bootstrap | Original website template and styling foundation |
+| Bootstrap Icons | Visual interface elements |
+| Git | Version control and branch management |
+| GitHub | Repository management and pull requests |
+| GitHub Pages | Static website hosting and deployment |
+| VS Code | Local development and testing |
+| PowerShell | Command-line Git and file management |
+| Lighthouse | Performance and accessibility evaluation |
+| Affinity | Project graphics and reusable design templates |
 
+### Professional Skills
 
-<br>
+- Change and configuration management
+- Version control
+- Technical troubleshooting
+- Performance optimization
+- Accessibility awareness
+- Controlled production deployment
+- Technical documentation
 
-### Step 2: Create the Portfolio Repository
-To use GitHub Pages, the repository name must follow a very specific naming convention:
+## 04 — Development and Deployment Workflow
 
-Example: richardpblair.github.io
+The project uses a feature-branch workflow to separate
+development changes from the production website.
 
+![Development and Deployment Workflow](assets/portfolio-workflow.png)
 
-This is not a suggestion. This is a rule. GitHub Pages is very polite, but very strict.
+Changes are developed and tested locally before being
+committed and pushed to GitHub. Pull requests provide
+an opportunity to review changes before merging them
+into the main branch.
 
-I initialized the repository with a README file and confirmed everything was created successfully.
+GitHub Pages publishes the production website from the
+configured deployment source.
 
-<img src="images/repo.png" alt="Github Homepage" width="800">
+This workflow uses manual testing and review alongside
+GitHub Pages deployment automation.
 
-<br>
+## 05 — Implementation
 
-### Step 3: Enable GitHub Pages
-Inside the repository settings, I navigated to:
+### Original Website Development
 
-- **Settings → Pages**
+- Established a GitHub Pages repository.
+- Configured static website hosting.
+- Customized an existing Bootstrap-based website template.
+- Developed professional and technical content.
+- Published the initial portfolio website.
 
-<img src="images/settings.png" alt="Github Homepage" width="800">
+### Portfolio Modernization
 
-<br>
+- Introduced a consistent professional visual identity.
+- Redesigned the homepage and project cards.
+- Implemented interactive project category filtering.
+- Improved responsive layouts and accessibility.
+- Removed unnecessary homepage script dependencies.
+- Established reusable project branding templates.
+- Standardized GitHub project documentation.
+- Connected portfolio project cards directly to their repositories.
+- Established a feature-branch development workflow.
+- Prepared a Git rollback reference before deployment.
 
-<img src="images/pages.png" alt="Github Homepage" width="800">
+### Supporting Resources
 
-<br>
+- [Original Implementation Guide](docs/implementation-guide.md)
+- [Website Source Repository](https://github.com/richardpblair/richardpblair.github.io)
+- [Live Portfolio Website](https://richardpblair.github.io/)
 
-- Set the source to **Deploy from a branch**
-- Selected:
-  - Branch: `main`
-- Saved the configuration
+## 06 — Testing and Results
 
-<br>
+The modernized website was evaluated through local testing
+and Lighthouse performance analysis.
 
-<img src="images/pages setings.png" alt="Github Homepage" width="800">
+### Lighthouse Performance Results
 
-<br>
+| Metric | Before | After |
+|---|---:|---:|
+| Desktop Performance | 94 | 100 |
+| Mobile Performance | 59 | 96 |
+| Mobile First Contentful Paint | 6.6 s | 2.1 s |
+| Mobile Largest Contentful Paint | 6.6 s | 2.1 s |
 
-After a short wait (and at least one refresh), GitHub deployed the site and made it publicly accessible. No servers were harmed in the process.
+### Additional Lighthouse Results
 
-<br>
+| Category | Recorded Score |
+|---|---:|
+| Accessibility | 100 |
+| Best Practices | 100 |
+| SEO | 100 |
 
-### Step 4: Build the Website Using a Professional Template
-Rather than starting from a completely blank page, I used the **MyPage template from BootstrapMade** as a starting point.
+These results were recorded during local development testing.
+They do not represent independently verified production
+performance measurements or comprehensive accessibility
+and security assessments.
 
-<br>
+### Functional Validation
 
-<img src="images/bootstrap.png" alt="Github Homepage" width="800">
+- Responsive desktop and mobile layouts.
+- Interactive project filtering.
+- Project navigation and repository links.
+- Successful GitHub Pages deployment.
 
-<br>
+## 07 — Challenges and Lessons Learned
 
-Using a pre-built template reflects real-world environments, where you’re often handed existing code and told, “Cool, now make it better.”
+### Technical Lessons
 
-During this phase, I:
-- Downloaded and extracted the MyPage template
-- Reviewed the HTML and CSS to understand how the site was structured
-- Customized content, sections, and layout to reflect my experience and projects
-- Removed sections I didn’t need (because less clutter = fewer things to break)
-- Adjusted styling and navigation for clarity and usability
+- Existing codebases should be understood before modification.
+- Unnecessary scripts can negatively affect website performance.
+- Responsive design requires testing across different screen sizes.
+- Accessibility should be considered throughout development.
+- Version control provides traceability and recovery options.
 
-All changes were made locally using VS Code and tracked with Git commits before being pushed to GitHub. Each push automatically redeployed the site using GitHub Pages, which made testing changes fast and mildly addictive.
+### Professional Lessons
 
-This step gave me hands-on experience working with an existing codebase — something you do constantly in real IT and development roles.
+- Feature branches reduce the risk of unintended production changes.
+- Testing should occur before deployment.
+- Rollback preparation supports responsible change management.
+- Reusable design templates improve consistency and efficiency.
+- Maintaining a single source of technical documentation
+  reduces duplication and maintenance requirements.
 
-<br>
+## 08 — Future Improvements
 
-<img src="images/vscode.png" alt="Github Homepage" width="800">
+- [ ] Expand the portfolio with additional cybersecurity projects.
+- [ ] Continue evaluating website performance.
+- [ ] Explore automated testing and security scanning.
+- [ ] Evaluate additional web security controls.
+- [ ] Maintain current professional credentials and experience.
 
-<br>
+---
 
-**Helpful = Add the following extensions to view your site as you build it (Found out about this towaard the end)**
-* Live Peview
-* Live Server
+## Repository Structure
 
-<br>
+    How-to-build-a-profile-page/
+    ├── assets/          # Banner and workflow diagram
+    ├── docs/            # Original implementation guide
+    ├── screenshots/     # Supporting technical evidence
+    ├── .gitignore       # Git exclusion rules
+    └── README.md       # Project documentation
 
-## Challenges & Lessons Learned
-- One missing semicolon can ruin your entire afternoon
-- Small HTML or CSS changes can have surprisingly dramatic results
-- Git commit history is your best friend when something breaks
-- Version control saves you from yourself
-- AI tools are helpful, but understanding *why* something works is more important than copy-pasting fixes
+## Author
 
-I am not a web development expert — but I now understand how websites are structured, modified, and deployed without panic.
+**Richard P. Blair**
 
-<br>
+Cybersecurity Student | CompTIA Certified | U.S. Army Veteran
 
-## Final Outcome
-- A live GitHub Pages portfolio website
-- A clean, professional place to showcase projects
-- A repeatable workflow for adding future work
-- Increased confidence using Git, GitHub, HTML, and CSS ( Still a long way to go )
+Western Governors University
+B.S. Cybersecurity and Information Assurance
 
-Most importantly, this project allows me to **show my work**, not just talk about it.
+- [Professional Portfolio](https://richardpblair.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/richardpblair/)
+- [GitHub](https://github.com/richardpblair)
 
-<br>
+---
 
-## Next Steps
-- Add additional projects and lab write-ups
-- Improve design, accessibility, and responsiveness
-- Include screenshots, diagrams, and technical explanations
-- Continue breaking things safely and fixing them faster
-
-<br>
-
-## Why This Project Matters
-This project demonstrates:
-- Initiative and self-directed learning
-- Practical use of version control
-- The ability to work with and customize existing code
-- Clear technical documentation (with minimal crying)
-
-For anyone starting in IT or cybersecurity, this is a low-cost, high-impact way to build a professional portfolio and stand out to prospective employers. So go out there. Build things. Break things. Fix them. Learn why they broke — and do it again. That’s how real IT skills are earned.
+**Discipline | Integrity | Continuous Learning**
